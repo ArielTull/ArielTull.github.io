@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ariel Tull — IT Project Management Consultant</title>
-<meta name="description" content="Ariel Tull, MSHRM, PMP — IT Project Management Consultant. Proof of work across fintech operations, ATM fleet management, and process automation.">
+<title>Ariel Tull — Enterprise Project Management Consultant</title>
+<meta name="description" content="Ariel Tull, MSHRM, PMP — Enterprise Project Management Consultant. Proof of work across fintech operations, ATM fleet management, and process automation.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -63,7 +63,7 @@
   .page-desc{font-size:16px;color:#C7CCD8;max-width:600px;}
 
   .stat-row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:40px;}
-  .stat-chip{border:1px solid var(--border-dark);background:rgba(255,255,255,0.03);padding:14px 20px;min-width:150px;border-radius:var(--radius);}
+  .stat-chip{border:1px solid var(--border-dark);background:rgba(255,255,255,0.03);padding:14px 20px;min-width:150px;max-width:230px;border-radius:var(--radius);}
   .stat-chip .num{font-family:'IBM Plex Mono',monospace;font-size:23px;font-weight:600;color:#FAFAF7;display:block;}
   .stat-chip .label{font-size:12px;color:#9CA5B8;letter-spacing:0.03em;margin-top:3px;display:block;}
 
@@ -146,8 +146,18 @@
   .cred-item:last-child{margin-bottom:0;}
   .cred-item .name{font-size:17px;font-weight:600;color:var(--navy-900);margin-bottom:3px;}
   .cred-item .meta{font-size:14px;color:var(--slate);}
-  .cred-item .meta .mono{color:var(--navy-700);}
-  @media (max-width:760px){.cred-grid{grid-template-columns:1fr;}}
+  .resume-link{display:inline-flex;align-items:center;gap:8px;margin-top:20px;font-size:14px;font-weight:600;color:var(--navy-900);border:1px solid var(--navy-900);border-radius:var(--radius);padding:10px 18px;transition:background .15s ease,color .15s ease,border-color .15s ease;}
+  .resume-link:hover{background:var(--navy-900);color:#fff;}
+  .resume-link-icon{font-family:'IBM Plex Mono',monospace;font-size:13px;}
+
+  /* CORE COMPETENCIES */
+  .comp-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;}
+  .comp-card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:24px 26px;}
+  .comp-card .cat{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--gold);font-weight:600;display:flex;align-items:center;gap:7px;margin-bottom:16px;}
+  .comp-card .cat .dot{width:6px;height:6px;border-radius:50%;background:var(--gold);}
+  .comp-pills{display:flex;flex-wrap:wrap;gap:8px;}
+  .comp-pill{font-size:13px;color:var(--navy-700);background:var(--paper-dim);border:1px solid var(--border);border-radius:20px;padding:6px 14px;}
+  @media (max-width:760px){.comp-grid{grid-template-columns:1fr;}}
 
   /* CONTACT */
   .contact-block{background:linear-gradient(160deg, var(--navy-900) 0%, var(--navy-800) 55%, var(--navy-700) 100%);border-radius:4px;padding:52px 44px;color:#F2F1EC;position:relative;overflow:hidden;}
@@ -190,15 +200,16 @@
 
   <section class="hero">
     <div class="hero-inner">
-      <div class="eyebrow"><span class="pulse"></span>IT PROJECT MANAGEMENT CONSULTANT</div>
+      <div class="eyebrow"><span class="pulse"></span>ENTERPRISE PROJECT MANAGEMENT CONSULTANT</div>
       <h1 class="hero-name">Ariel Tull, MSHRM, PMP</h1>
       <p class="hero-title">Delivering large-scale fintech operations with precision, structure, and measurable results</p>
-      <p class="hero-desc">I lead complex technical initiatives end-to-end — from requirements through rollout — across fleets of hundreds of devices, cross-functional teams, and vendor ecosystems. This is a record of what I've actually built.</p>
+      <p class="hero-desc" style="margin-bottom:16px;">I lead complex technical initiatives end-to-end — from requirements through rollout — across fleets of hundreds of devices, cross-functional teams, and vendor ecosystems. This is a record of what I've actually built.</p>
+      <p class="hero-desc">Although my experience has been concentrated in financial technology operations, the core of my career has been leading enterprise technology projects, managing stakeholders, driving process transformation, mitigating risk, and delivering business outcomes—skills that transfer directly across industries.</p>
 
       <div class="stat-row">
         <div class="stat-chip"><span class="num mono">18+</span><span class="label">Years in fintech</span></div>
-        <div class="stat-chip"><span class="num mono">5+</span><span class="label">Years leading projects</span></div>
-        <div class="stat-chip"><span class="num mono">700+</span><span class="label">Devices managed</span></div>
+        <div class="stat-chip"><span class="num mono">8+</span><span class="label">Years leading enterprise technology initiatives within highly regulated financial services environments</span></div>
+        <div class="stat-chip"><span class="num mono">5,500+</span><span class="label">Devices managed</span></div>
         <div class="stat-chip"><span class="num mono">100%</span><span class="label">Error elimination, key initiative</span></div>
       </div>
 
@@ -297,7 +308,7 @@
     <div class="page-header-inner">
       <div class="eyebrow"><span class="pulse"></span>CAREER STORY</div>
       <h1 class="page-title">Built role by role, program by program</h1>
-      <p class="page-desc">18+ years in fintech operations, with the last 5+ spent leading projects and owning the programs behind the numbers.</p>
+      <p class="page-desc">18+ years in fintech operations, with the last 8+ spent leading enterprise technology initiatives within highly regulated financial services environments.</p>
     </div>
   </div>
 
@@ -308,14 +319,16 @@
         <div class="role-block">
           <div class="role-marker"><span class="dot"></span></div>
           <div class="role-dates mono">May 2021 — Present</div>
-          <div class="role-title">Sr. Database Project Manager</div>
+          <div class="role-title">Enterprise Project Management Consultant</div>
           <div class="role-company">Santander Bank, via Insight Global</div>
           <div class="role-card">
             <span class="k">What I own</span>
             <ul>
-              <li>Serve as application owner for the ATM monitoring platform used across the IT Channels &amp; End User division, ensuring all ATMs in the fleet communicate properly with the monitoring software.</li>
-              <li>Provide direct support to the team for daily reporting issues and navigating the monitoring application.</li>
-              <li>Lead all initiatives tied to the ATM monitoring application — automating processes, enhancing existing ones, and working directly with the platform vendor to resolve issues.</li>
+              <li>Direct end-to-end delivery of enterprise technology initiatives across a 700+ device fleet — requirements, risk assessment, vendor coordination, testing, deployment, and post-implementation review.</li>
+              <li>Lead risk assessments and mitigation planning, improving deployment readiness and reducing delays across the infrastructure.</li>
+              <li>Automated performance reporting across 700+ devices, cutting manual effort by 50% and improving accuracy.</li>
+              <li>Redesign operational workflows and support procedures to reduce recurring incidents and improve efficiency.</li>
+              <li>Serve as technical/business SME and vendor liaison — platform consultation, ITSM guidance, and post-implementation debriefs.</li>
             </ul>
             <div class="role-note">All three featured case studies on the homepage were delivered in this role. <button data-nav="home" data-scroll="work">See the full case studies →</button></div>
           </div>
@@ -329,9 +342,27 @@
           <div class="role-card">
             <span class="k">What I owned</span>
             <ul>
-              <li>Managed a team responsible for all service-related issues on remote, off-premise ATMs — hardware, software, network and communication issues, and site changes.</li>
-              <li>Worked directly with vendors to identify opportunities for growth and process enhancement.</li>
-              <li>Developed and led a talent identification and development project adopted by the management team for use with direct teams.</li>
+              <li>Directed enterprise infrastructure programs supporting a 5,500+ device fleet across multiple regions — deployments, telecom conversions, hardware upgrades, and operational transformation.</li>
+              <li>Managed vendor performance and relationships, enforcing SLA, KRI, and KPI compliance across multiple contracted partners.</li>
+              <li>Established standards and procedures that improved operational consistency and team effectiveness.</li>
+              <li>Developed talent programs to accelerate skill development across a multi-person operations group.</li>
+              <li>Identified transaction and deposit growth opportunities in support of broader business objectives.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="role-block">
+          <div class="role-marker"><span class="dot"></span></div>
+          <div class="role-dates mono">February 2017 — April 2020</div>
+          <div class="role-title">Senior ATM Coordinator</div>
+          <div class="role-company">PNC Financial Services, Philadelphia, PA</div>
+          <div class="role-card">
+            <span class="k">What I owned</span>
+            <ul>
+              <li>Automated reporting processes using Excel, boosting team productivity by 40% and eliminating manual data compilation.</li>
+              <li>Created and documented standardized workflows, SOPs, and database update procedures, driving operational consistency across a 20+ person operations team.</li>
+              <li>Supported enterprise technology implementations and performance management programs, recommending improvements based on trend analysis.</li>
+              <li>Mentored and trained team members, fostering a culture of continuous improvement and professional development.</li>
             </ul>
           </div>
         </div>
@@ -388,6 +419,9 @@
         <div class="section-eyebrow"><span class="dot"></span>CREDENTIALS</div>
         <h2 class="section-title">Certifications &amp; education</h2>
         <p class="section-sub">Formal training that backs up the work in the case studies and career story.</p>
+        <a class="resume-link" href="resume.pdf" download>
+          <span class="resume-link-icon">↓</span> Download full resume (PDF)
+        </a>
       </div>
 
       <div class="cred-grid">
@@ -412,6 +446,63 @@
           <div class="cred-item">
             <div class="name">Bachelor of Science, Business Administration</div>
             <div class="meta">Gwynedd Mercy University</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-eyebrow"><span class="dot"></span>CORE COMPETENCIES</div>
+        <h2 class="section-title">Skills that transfer across industries</h2>
+        <p class="section-sub">The capabilities behind the work — built in fintech, applicable anywhere enterprise technology programs need to be delivered.</p>
+      </div>
+
+      <div class="comp-grid">
+        <div class="comp-card">
+          <div class="cat"><span class="dot"></span>PROJECT MANAGEMENT</div>
+          <div class="comp-pills">
+            <span class="comp-pill">Full Lifecycle Management</span>
+            <span class="comp-pill">Risk Assessment &amp; Mitigation</span>
+            <span class="comp-pill">Agile/Scrum</span>
+            <span class="comp-pill">Requirements Gathering</span>
+            <span class="comp-pill">Stakeholder Engagement</span>
+            <span class="comp-pill">Vendor Management</span>
+          </div>
+        </div>
+
+        <div class="comp-card">
+          <div class="cat"><span class="dot"></span>IT OPERATIONS &amp; ITSM</div>
+          <div class="comp-pills">
+            <span class="comp-pill">ServiceNow (CSA)</span>
+            <span class="comp-pill">Workflow Automation</span>
+            <span class="comp-pill">Incident Management</span>
+            <span class="comp-pill">SLA/KPI Reporting</span>
+            <span class="comp-pill">Process Optimization</span>
+            <span class="comp-pill">SOPs</span>
+          </div>
+        </div>
+
+        <div class="comp-card">
+          <div class="cat"><span class="dot"></span>DATA &amp; REPORTING</div>
+          <div class="comp-pills">
+            <span class="comp-pill">Reporting Automation</span>
+            <span class="comp-pill">Dashboard Development</span>
+            <span class="comp-pill">Excel Automation</span>
+            <span class="comp-pill">Performance Analytics</span>
+            <span class="comp-pill">Trend Analysis</span>
+          </div>
+        </div>
+
+        <div class="comp-card">
+          <div class="cat"><span class="dot"></span>LEADERSHIP</div>
+          <div class="comp-pills">
+            <span class="comp-pill">Cross-Functional Team Coordination</span>
+            <span class="comp-pill">Mentoring &amp; Training</span>
+            <span class="comp-pill">Change Management</span>
+            <span class="comp-pill">Continuous Improvement</span>
           </div>
         </div>
       </div>
